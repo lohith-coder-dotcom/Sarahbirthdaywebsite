@@ -1,0 +1,9 @@
+{
+  "name": "birthday-surprise",
+  "version": "1.0.0",
+  "description": "A beautiful birthday surprise website for Sarah",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Static HTML/CSS/JS project - no build needed'"
+  }
+}
